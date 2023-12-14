@@ -44,7 +44,7 @@ While InstaFans offers valuable features, `it's crucial to use them responsibly 
 
 ## Troubleshooting
 
-- <a href="">instagrapi</a>
+- <a href="https://github.com/TnYtCoder/InstaFans/wiki/instagrapi-installation-error">instagrapi</a>
 - <a href="">Pillow</a>
 
 <sub>Let Me Know If You Are Also Facing These Type Of Errors</sub>
